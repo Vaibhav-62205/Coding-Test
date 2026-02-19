@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { X, Calendar, Film, Ruler, Weight, Star, User } from "lucide-react";
+import { X, Calendar, Film, Ruler, Weight, Star} from "lucide-react";
 import {
   formatDate,
   cmToMeters,
